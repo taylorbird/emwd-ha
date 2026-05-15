@@ -1,0 +1,24 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "EMWD Water Usage",
+        "description": "Connect to your Eastern Municipal Water District account to monitor water usage. Your Meter ID can be found on the Smart Meter page of your EMWD MyAccount portal.",
+        "data": {
+          "username": "EMWD Username",
+          "password": "EMWD Password",
+          "browserless_url": "Browserless WebSocket URL",
+          "meter_id": "Meter ID"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Unable to connect to Browserless or EMWD portal.",
+      "invalid_auth": "Invalid EMWD username or password.",
+      "unknown": "An unexpected error occurred."
+    },
+    "abort": {
+      "already_configured": "This meter is already configured."
+    }
+  }
+}

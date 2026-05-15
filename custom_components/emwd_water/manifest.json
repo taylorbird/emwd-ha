@@ -1,0 +1,12 @@
+{
+  "domain": "emwd_water",
+  "name": "EMWD Water Usage",
+  "codeowners": [],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/tbird/emwd-water",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/tbird/emwd-water/issues",
+  "requirements": ["playwright>=1.40.0"],
+  "version": "0.1.0"
+}
