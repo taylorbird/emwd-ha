@@ -13,7 +13,7 @@ Full design doc at `docs/design.md` — contains all site details, login flow, d
 - Python 3.12+
 - Home Assistant custom component
 - Playwright (async) connecting to Browserless v2 via CDP
-- Browserless container at `ws://browserless.thebirds.casa`
+- Browserless container at `ws://browserless.example.com`
 
 ## Structure
 

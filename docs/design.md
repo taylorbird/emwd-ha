@@ -95,7 +95,7 @@ var data = {
 ### Approach: Playwright via CDP to Browserless
 
 - Use `playwright` async API to connect to Browserless v2 container
-- Browserless connection: `ws://browserless.thebirds.casa?token=TOKEN`
+- Browserless connection: `ws://browserless.example.com?token=TOKEN`
 - Full browser automation handles login, navigation, JS evaluation
 - Resilient to minor site changes
 
@@ -131,7 +131,7 @@ All sensors include attributes with the full 24-hour breakdown.
 User provides:
 - EMWD Username
 - EMWD Password
-- Browserless WebSocket URL (e.g. `ws://browserless.thebirds.casa?token=...`)
+- Browserless WebSocket URL (e.g. `ws://browserless.example.com?token=...`)
 - Meter ID (default: auto-detect, or manual entry)
 
 ### Polling
